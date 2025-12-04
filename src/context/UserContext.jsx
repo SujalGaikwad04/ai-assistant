@@ -1,5 +1,5 @@
 import React, { createContext, useState } from 'react'
-import run from '../assets/gemini.js';
+import run from '../gemini.js';
 export const datacontext=createContext()
 
 function UserContext({children}) {
